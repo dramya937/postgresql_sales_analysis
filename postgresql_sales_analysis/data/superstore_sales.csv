@@ -1,0 +1,4 @@
+order_id,order_date,ship_date,customer_name,segment,country,city,state,region,product_id,category,sub_category,product_name,sales,quantity,discount,profit
+CA-2019-1001,2019-01-05,2019-01-07,John Smith,Consumer,United States,Los Angeles,California,West,FUR-BO-1001,Furniture,Bookcases,Ikea Bookcase,250.5,2.0,0.1,45.0
+CA-2019-1002,2019-01-07,2019-01-09,Anna Lee,Corporate,United States,New York,New York,East,OFF-PA-1002,Office Supplies,Paper,A4 Paper Ream,15.0,,0.0,2.5
+TX-2019-1003,2019-01-10,2019-01-12,Robert Brown,Home Office,United States,Houston,Texas,Central,TEC-PH-1003,Technology,Phones,iPhone X,899.99,1.0,0.15,150.0

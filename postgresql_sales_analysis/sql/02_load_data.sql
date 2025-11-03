@@ -1,0 +1,1 @@
+COPY sales FROM '/path/to/superstore_sales.csv' DELIMITER ',' CSV HEADER;

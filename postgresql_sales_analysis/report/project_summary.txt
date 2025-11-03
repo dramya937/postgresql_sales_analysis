@@ -1,0 +1,2 @@
+This project cleans, formats, and analyzes PostgreSQL sales data using SQL scripts.
+It includes queries to identify top products, clean data, and impute missing quantities.
